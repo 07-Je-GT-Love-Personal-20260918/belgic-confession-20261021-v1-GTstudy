@@ -274,7 +274,8 @@
     "320px card stays inside client width",
     "John 6/10/17/18 continuation dropdown preserves chapter and verses",
     "Repeated five historical disclosures return closed without overflow",
-    "129 Heidelberg sections text matches canonical payload after enhancement"
+    "129 Heidelberg sections text matches canonical payload after enhancement",
+    "Public v4 Vercel domain: Roman 9:11 reader opened and closed via title"
   ],
   "notes": [
     "Copyrighted Bible is displayed by an external authorized reader; not copied into repository",

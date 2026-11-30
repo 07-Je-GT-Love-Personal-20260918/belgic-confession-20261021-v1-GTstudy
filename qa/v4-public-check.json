@@ -1,0 +1,742 @@
+{
+  "date": "2026-11-30",
+  "checked_at_utc": "2026-11-30T14:37:47.262799+00:00",
+  "hosts": {
+    "github": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/",
+    "surge": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/",
+    "vercel": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/"
+  },
+  "method": "Unauthenticated HTTPS GET; compare each response to local release bytes, ignoring CRLF/LF differences for text, byte-for-byte for binary.",
+  "checks": [
+    {
+      "host": "github",
+      "file": "index.html",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/index.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "ec73de9ec8279e36ba3e288411f2446ea68ab03e38f2f88c043026cdbf18438d"
+    },
+    {
+      "host": "github",
+      "file": "reader.html",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/reader.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "33b8efbda1d9102640c58ff4096db873a824a208fcb1b8419a95d9cc9307c62b"
+    },
+    {
+      "host": "github",
+      "file": "style.css",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/style.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "42bc3df9b9eb25ae5c399703caa66b2fd178cd7e4970a5c82cc6faa002b2f081"
+    },
+    {
+      "host": "github",
+      "file": "app.js",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/app.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "77602d0abbd782c25ff8fd0fece527a986d8a0c9ac9d109e5fcaaee3c765291d"
+    },
+    {
+      "host": "github",
+      "file": "originals.json",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/originals.json",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "772503daf077b43f5eb46ae03678f288014c7d31ec3d97e78017501b1a31e5c6",
+      "original_sections": 232
+    },
+    {
+      "host": "github",
+      "file": "favicon.svg",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/favicon.svg",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "05658d497182c59be61e80bec98beb0dc3f4ba03eee20af6ed359cf14a2b7b4d"
+    },
+    {
+      "host": "github",
+      "file": "source-report.html",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/source-report.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "bb7663ec460d38f516e80e95e5b89ae2cd8d1efa236938027d7b870f0629a5de"
+    },
+    {
+      "host": "github",
+      "file": "source-baseline.json",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/source-baseline.json",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "b149878c0ea1da3fd5a29f3d0d9856531a9489646d1cad02cc3c28d44650aa2e"
+    },
+    {
+      "host": "github",
+      "file": "source-recheck.json",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/source-recheck.json",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "9463f9158b803c9226f61937fcbba70b4d619a2d96eb0744a72f24fe5a81c750"
+    },
+    {
+      "host": "github",
+      "file": "atlas.html",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/atlas.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "3b7b9d58baf0435b3625b718eb224f66ac09256f636517678a8323dc8901db61"
+    },
+    {
+      "host": "github",
+      "file": "enhance.css",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/enhance.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "597c0e6875a988b6ac6dd1e2fbe507409c2db794901c3ca8095d7de5121e546f"
+    },
+    {
+      "host": "github",
+      "file": "enhance.js",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/enhance.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "eb62334fc148c027f10ff075c67988d40b6c1d6a5996ccc89d6c2f27b1b1cf98"
+    },
+    {
+      "host": "github",
+      "file": "reader.js",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/reader.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "ba74f100951e01497c446a1074e7fe775d1dae56d90cc52cbabf4e7c4b1eded9"
+    },
+    {
+      "host": "github",
+      "file": "reader-belgic.html",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/reader-belgic.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "3611f26e4e338b94976159d3399e550c18b862ba07ec36adf5640aa27ad48c41"
+    },
+    {
+      "host": "github",
+      "file": "reader-heidelberg.html",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/reader-heidelberg.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "b382eece4ebb274007e2158735afad186161358b2e3435e31b6dddaa1ba609da"
+    },
+    {
+      "host": "github",
+      "file": "reader-dort.html",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/reader-dort.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "6adbf0bec08b56dea12c9ce2feafd8421198341e2213b907d25cc4e24ab7851d"
+    },
+    {
+      "host": "github",
+      "file": "reader-nicene.html",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/reader-nicene.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "aff97fe7cde9577177f339383ca48456cf5c5efdcf6fa1ee16fdfffa821a14a1"
+    },
+    {
+      "host": "github",
+      "file": "reader-athanasian.html",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/reader-athanasian.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "0a221facd1ff3b099bf945c2e18e833093a5a2e6e26accfa0705d8f1deaa6816"
+    },
+    {
+      "host": "github",
+      "file": "vendor/leaflet/leaflet.js",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/vendor/leaflet/leaflet.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a"
+    },
+    {
+      "host": "github",
+      "file": "vendor/leaflet/leaflet.css",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/vendor/leaflet/leaflet.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "337bfca5cabd03b39815b2700febe2b3b7edf55921c59cd49f88ecb328212303"
+    },
+    {
+      "host": "github",
+      "file": "creeds.html",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/creeds.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "f90f87da5d6ef38bb101f447d79e3b48c36d17a90d1e478368a6089eeb651336"
+    },
+    {
+      "host": "github",
+      "file": "studio.css",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/studio.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "e2e152ac2b47fe7cab34210fdfe48e20b48ed6d84e627432d6079253ae8e580e"
+    },
+    {
+      "host": "github",
+      "file": "story-poster.webp",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/story-poster.webp",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "b1bb703658c187eb1d725b9ef13e89818ce21125c8cf9b02f3390a94e4aa6a44"
+    },
+    {
+      "host": "github",
+      "file": "confession-story.mp4",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/confession-story.mp4",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "881a34ec129c1cafa13a8df55caf1d5e54b7c34fba748d763742685e3f128f60"
+    },
+    {
+      "host": "github",
+      "file": "connections.html",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/connections.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "e827a2b31a957d3bc71bfe4053154ab738e504a59dffca3e0efe5a40d2a298bf"
+    },
+    {
+      "host": "github",
+      "file": "passages.js",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/passages.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "ecca6529ad39a59be5a1f97ce7c96a266a43f75f435d15496b7a836f4ca7fd0e"
+    },
+    {
+      "host": "github",
+      "file": "reference-core.js",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/reference-core.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "de08f3f0c1a2d3e29f1eabf42cd1182dae4fc811d24563810b431c4657605298"
+    },
+    {
+      "host": "github",
+      "file": "reading.css",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/reading.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "56e4edd5e8fd7153d143b365a15d6fa6e86e53669af7f20179291edd10934373"
+    },
+    {
+      "host": "github",
+      "file": "bible-books.json",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/bible-books.json",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "066285004b10d5867515bd62159d6e05952dc528a5d8ed1d3932b0f16b972d89"
+    },
+    {
+      "host": "github",
+      "file": "",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "ec73de9ec8279e36ba3e288411f2446ea68ab03e38f2f88c043026cdbf18438d"
+    },
+    {
+      "host": "surge",
+      "file": "index.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/index.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "ec73de9ec8279e36ba3e288411f2446ea68ab03e38f2f88c043026cdbf18438d"
+    },
+    {
+      "host": "surge",
+      "file": "reader.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/reader.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "33b8efbda1d9102640c58ff4096db873a824a208fcb1b8419a95d9cc9307c62b"
+    },
+    {
+      "host": "surge",
+      "file": "style.css",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/style.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "42bc3df9b9eb25ae5c399703caa66b2fd178cd7e4970a5c82cc6faa002b2f081"
+    },
+    {
+      "host": "surge",
+      "file": "app.js",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/app.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "77602d0abbd782c25ff8fd0fece527a986d8a0c9ac9d109e5fcaaee3c765291d"
+    },
+    {
+      "host": "surge",
+      "file": "originals.json",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/originals.json",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "66d81a14bba1e1b0735dd77b2b990eafb59715c8800be6cd6b6376758be3941d",
+      "original_sections": 232
+    },
+    {
+      "host": "surge",
+      "file": "favicon.svg",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/favicon.svg",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "05658d497182c59be61e80bec98beb0dc3f4ba03eee20af6ed359cf14a2b7b4d"
+    },
+    {
+      "host": "surge",
+      "file": "source-report.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/source-report.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "bb7663ec460d38f516e80e95e5b89ae2cd8d1efa236938027d7b870f0629a5de"
+    },
+    {
+      "host": "surge",
+      "file": "source-baseline.json",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/source-baseline.json",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "4e79ce78097b994b898c350d2c259e2013b10ce054ac27a01d9688bd26182637"
+    },
+    {
+      "host": "surge",
+      "file": "source-recheck.json",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/source-recheck.json",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "725156b7c52df1a656e13ee3cb00a80bfa5a6722299ef79190ead2b288cf5a80"
+    },
+    {
+      "host": "surge",
+      "file": "atlas.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/atlas.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "3b7b9d58baf0435b3625b718eb224f66ac09256f636517678a8323dc8901db61"
+    },
+    {
+      "host": "surge",
+      "file": "enhance.css",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/enhance.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "2687afe9b0bc52f6650cdaeb4a5fcd6dda76efb554ae2a9ce3c208dc1d340a6e"
+    },
+    {
+      "host": "surge",
+      "file": "enhance.js",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/enhance.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "eb62334fc148c027f10ff075c67988d40b6c1d6a5996ccc89d6c2f27b1b1cf98"
+    },
+    {
+      "host": "surge",
+      "file": "reader.js",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/reader.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "ba74f100951e01497c446a1074e7fe775d1dae56d90cc52cbabf4e7c4b1eded9"
+    },
+    {
+      "host": "surge",
+      "file": "reader-belgic.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/reader-belgic.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "3611f26e4e338b94976159d3399e550c18b862ba07ec36adf5640aa27ad48c41"
+    },
+    {
+      "host": "surge",
+      "file": "reader-heidelberg.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/reader-heidelberg.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "b382eece4ebb274007e2158735afad186161358b2e3435e31b6dddaa1ba609da"
+    },
+    {
+      "host": "surge",
+      "file": "reader-dort.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/reader-dort.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "6adbf0bec08b56dea12c9ce2feafd8421198341e2213b907d25cc4e24ab7851d"
+    },
+    {
+      "host": "surge",
+      "file": "reader-nicene.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/reader-nicene.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "aff97fe7cde9577177f339383ca48456cf5c5efdcf6fa1ee16fdfffa821a14a1"
+    },
+    {
+      "host": "surge",
+      "file": "reader-athanasian.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/reader-athanasian.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "0a221facd1ff3b099bf945c2e18e833093a5a2e6e26accfa0705d8f1deaa6816"
+    },
+    {
+      "host": "surge",
+      "file": "vendor/leaflet/leaflet.js",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/vendor/leaflet/leaflet.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a"
+    },
+    {
+      "host": "surge",
+      "file": "vendor/leaflet/leaflet.css",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/vendor/leaflet/leaflet.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "a7837102824184820dfa198d1ebcd109ff6d0ff9a2672a074b9a1b4d147d04c6"
+    },
+    {
+      "host": "surge",
+      "file": "creeds.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/creeds.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "f90f87da5d6ef38bb101f447d79e3b48c36d17a90d1e478368a6089eeb651336"
+    },
+    {
+      "host": "surge",
+      "file": "studio.css",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/studio.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "e2e152ac2b47fe7cab34210fdfe48e20b48ed6d84e627432d6079253ae8e580e"
+    },
+    {
+      "host": "surge",
+      "file": "story-poster.webp",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/story-poster.webp",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "b1bb703658c187eb1d725b9ef13e89818ce21125c8cf9b02f3390a94e4aa6a44"
+    },
+    {
+      "host": "surge",
+      "file": "confession-story.mp4",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/confession-story.mp4",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "881a34ec129c1cafa13a8df55caf1d5e54b7c34fba748d763742685e3f128f60"
+    },
+    {
+      "host": "surge",
+      "file": "connections.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/connections.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "e827a2b31a957d3bc71bfe4053154ab738e504a59dffca3e0efe5a40d2a298bf"
+    },
+    {
+      "host": "surge",
+      "file": "passages.js",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/passages.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "ecca6529ad39a59be5a1f97ce7c96a266a43f75f435d15496b7a836f4ca7fd0e"
+    },
+    {
+      "host": "surge",
+      "file": "reference-core.js",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/reference-core.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "de08f3f0c1a2d3e29f1eabf42cd1182dae4fc811d24563810b431c4657605298"
+    },
+    {
+      "host": "surge",
+      "file": "reading.css",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/reading.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "56e4edd5e8fd7153d143b365a15d6fa6e86e53669af7f20179291edd10934373"
+    },
+    {
+      "host": "surge",
+      "file": "bible-books.json",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/bible-books.json",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "066285004b10d5867515bd62159d6e05952dc528a5d8ed1d3932b0f16b972d89"
+    },
+    {
+      "host": "surge",
+      "file": "",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "ec73de9ec8279e36ba3e288411f2446ea68ab03e38f2f88c043026cdbf18438d"
+    },
+    {
+      "host": "vercel",
+      "file": "index.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/index.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "ec73de9ec8279e36ba3e288411f2446ea68ab03e38f2f88c043026cdbf18438d"
+    },
+    {
+      "host": "vercel",
+      "file": "reader.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/reader.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "33b8efbda1d9102640c58ff4096db873a824a208fcb1b8419a95d9cc9307c62b"
+    },
+    {
+      "host": "vercel",
+      "file": "style.css",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/style.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "42bc3df9b9eb25ae5c399703caa66b2fd178cd7e4970a5c82cc6faa002b2f081"
+    },
+    {
+      "host": "vercel",
+      "file": "app.js",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/app.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "77602d0abbd782c25ff8fd0fece527a986d8a0c9ac9d109e5fcaaee3c765291d"
+    },
+    {
+      "host": "vercel",
+      "file": "originals.json",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/originals.json",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "66d81a14bba1e1b0735dd77b2b990eafb59715c8800be6cd6b6376758be3941d",
+      "original_sections": 232
+    },
+    {
+      "host": "vercel",
+      "file": "favicon.svg",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/favicon.svg",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "05658d497182c59be61e80bec98beb0dc3f4ba03eee20af6ed359cf14a2b7b4d"
+    },
+    {
+      "host": "vercel",
+      "file": "source-report.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/source-report.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "bb7663ec460d38f516e80e95e5b89ae2cd8d1efa236938027d7b870f0629a5de"
+    },
+    {
+      "host": "vercel",
+      "file": "source-baseline.json",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/source-baseline.json",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "4e79ce78097b994b898c350d2c259e2013b10ce054ac27a01d9688bd26182637"
+    },
+    {
+      "host": "vercel",
+      "file": "source-recheck.json",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/source-recheck.json",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "725156b7c52df1a656e13ee3cb00a80bfa5a6722299ef79190ead2b288cf5a80"
+    },
+    {
+      "host": "vercel",
+      "file": "atlas.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/atlas.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "3b7b9d58baf0435b3625b718eb224f66ac09256f636517678a8323dc8901db61"
+    },
+    {
+      "host": "vercel",
+      "file": "enhance.css",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/enhance.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "2687afe9b0bc52f6650cdaeb4a5fcd6dda76efb554ae2a9ce3c208dc1d340a6e"
+    },
+    {
+      "host": "vercel",
+      "file": "enhance.js",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/enhance.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "eb62334fc148c027f10ff075c67988d40b6c1d6a5996ccc89d6c2f27b1b1cf98"
+    },
+    {
+      "host": "vercel",
+      "file": "reader.js",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/reader.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "ba74f100951e01497c446a1074e7fe775d1dae56d90cc52cbabf4e7c4b1eded9"
+    },
+    {
+      "host": "vercel",
+      "file": "reader-belgic.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/reader-belgic.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "3611f26e4e338b94976159d3399e550c18b862ba07ec36adf5640aa27ad48c41"
+    },
+    {
+      "host": "vercel",
+      "file": "reader-heidelberg.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/reader-heidelberg.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "b382eece4ebb274007e2158735afad186161358b2e3435e31b6dddaa1ba609da"
+    },
+    {
+      "host": "vercel",
+      "file": "reader-dort.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/reader-dort.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "6adbf0bec08b56dea12c9ce2feafd8421198341e2213b907d25cc4e24ab7851d"
+    },
+    {
+      "host": "vercel",
+      "file": "reader-nicene.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/reader-nicene.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "aff97fe7cde9577177f339383ca48456cf5c5efdcf6fa1ee16fdfffa821a14a1"
+    },
+    {
+      "host": "vercel",
+      "file": "reader-athanasian.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/reader-athanasian.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "0a221facd1ff3b099bf945c2e18e833093a5a2e6e26accfa0705d8f1deaa6816"
+    },
+    {
+      "host": "vercel",
+      "file": "vendor/leaflet/leaflet.js",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/vendor/leaflet/leaflet.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a"
+    },
+    {
+      "host": "vercel",
+      "file": "vendor/leaflet/leaflet.css",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/vendor/leaflet/leaflet.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "a7837102824184820dfa198d1ebcd109ff6d0ff9a2672a074b9a1b4d147d04c6"
+    },
+    {
+      "host": "vercel",
+      "file": "creeds.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/creeds.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "f90f87da5d6ef38bb101f447d79e3b48c36d17a90d1e478368a6089eeb651336"
+    },
+    {
+      "host": "vercel",
+      "file": "studio.css",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/studio.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "e2e152ac2b47fe7cab34210fdfe48e20b48ed6d84e627432d6079253ae8e580e"
+    },
+    {
+      "host": "vercel",
+      "file": "story-poster.webp",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/story-poster.webp",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "b1bb703658c187eb1d725b9ef13e89818ce21125c8cf9b02f3390a94e4aa6a44"
+    },
+    {
+      "host": "vercel",
+      "file": "confession-story.mp4",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/confession-story.mp4",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "881a34ec129c1cafa13a8df55caf1d5e54b7c34fba748d763742685e3f128f60"
+    },
+    {
+      "host": "vercel",
+      "file": "connections.html",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/connections.html",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "e827a2b31a957d3bc71bfe4053154ab738e504a59dffca3e0efe5a40d2a298bf"
+    },
+    {
+      "host": "vercel",
+      "file": "passages.js",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/passages.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "ecca6529ad39a59be5a1f97ce7c96a266a43f75f435d15496b7a836f4ca7fd0e"
+    },
+    {
+      "host": "vercel",
+      "file": "reference-core.js",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/reference-core.js",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "de08f3f0c1a2d3e29f1eabf42cd1182dae4fc811d24563810b431c4657605298"
+    },
+    {
+      "host": "vercel",
+      "file": "reading.css",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/reading.css",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "56e4edd5e8fd7153d143b365a15d6fa6e86e53669af7f20179291edd10934373"
+    },
+    {
+      "host": "vercel",
+      "file": "bible-books.json",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/bible-books.json",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "066285004b10d5867515bd62159d6e05952dc528a5d8ed1d3932b0f16b972d89"
+    },
+    {
+      "host": "vercel",
+      "file": "",
+      "url": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/",
+      "status": 200,
+      "matches_local_ignoring_line_endings": true,
+      "public_sha256": "ec73de9ec8279e36ba3e288411f2446ea68ab03e38f2f88c043026cdbf18438d"
+    }
+  ],
+  "passed": 90,
+  "total": 90,
+  "retry": {
+    "previous_checked_at_utc": "2026-11-30T14:37:19.705853+00:00",
+    "previous_passed": 86,
+    "retried_resources": 4
+  }
+}

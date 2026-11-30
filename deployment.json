@@ -53,5 +53,14 @@
       "surgeUrl": "https://belgic-confession-20261114-v3-gtstudy.surge.sh/",
       "vercelUrl": "https://belgic-confession-20261114-v3-gtstudy.vercel.app/"
     }
-  ]
+  ],
+  "publishedSiteCommit": "0aa399b760e3876ba86e327b892a802dea640cf6",
+  "githubPagesWorkflow": 46440862226,
+  "vercelDeployment": "https://belgic-confession-20261021-v1-gtstudy-q5s5qh1ci.vercel.app",
+  "verifiedPublicResources": {
+    "passed": 90,
+    "total": 90,
+    "checked": "2026-11-30",
+    "delivered": "2026-12-01"
+  }
 }
