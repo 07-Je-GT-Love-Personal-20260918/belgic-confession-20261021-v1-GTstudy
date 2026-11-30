@@ -1,4 +1,5 @@
-from study_v3 import story, offline_map, creed_page, VERSION, DATE
+from study_v3 import story, offline_map, creed_page
+from study_v4 import connections, finish_pages, VERSION, DATE
 """Build the complete static study edition. Python standard library only."""
 from pathlib import Path
 import json, html, hashlib
@@ -112,7 +113,7 @@ body+='''<div class="callout amber"><h3>版本与原文完整性的边界</h3><p
 for i,s in enumerate(overview['sources'],1): body+=f'<article><span>{i:02d}</span><div><h3>{anchor(s["url"],s["title"])}</h3><p>{e(s["use"])}</p></div></article>'
 body+='</div><details class="extension"><summary>更多研究入口 · 按传统与用途选择</summary><p>下列为继续查考入口，并不表示已逐篇核读或赞同全部文章；教会和神学院资料须按具体作者、文体与证据审查。</p><div class="resource-links">'
 for name,url in [('恩约教会','https://www.ccreformed.org/'),('改革宗初学者','https://www.reformedbeginner.net/'),('CanRC','https://canrc.org/'),('URCNA','https://www.urcna.org/'),('Heritage Reformed','https://heritagereformed.com/'),('PRCA','https://www.prca.org/'),('OPC · 长老会改革宗','https://opc.org/'),('Canadian Reformed Seminary','https://canadianreformedseminary.ca/'),('Westminster Seminary','https://www.wts.edu/'),('CRTS','https://crts.edu/')]: body+=anchor(url,name)
-body+='</div></details></section><footer><div><span class="brandmark">✦</span><b> GTstudy · 比利时信条</b><p>让认信回到圣经，让理解进入生活。</p></div><div><p>belgic-confession-20261114-v3-GTstudy</p><p>v1.0.0 · 2026.10.22 · Asia/Taipei</p><a href="reader.html">六份认信原文书房 ↗</a></div></footer></main><a href="#top" class="backtop" aria-label="回到顶部">↑</a><script type="application/json" id="flashData">'+json.dumps([dict(n=a['n'],title=a['title'],core=a['core'],memory=a['memory']) for a in articles],ensure_ascii=False).replace('</',r'<\/')+'</script></body></html>'
+body+='</div></details></section><footer><div><span class="brandmark">✦</span><b> GTstudy · 比利时信条</b><p>让认信回到圣经，让理解进入生活。</p></div><div><p>belgic-confession-20261130-v4-GTstudy</p><p>v1.0.0 · 2026.10.22 · Asia/Taipei</p><a href="reader.html">六份认信原文书房 ↗</a></div></footer></main><a href="#top" class="backtop" aria-label="回到顶部">↑</a><script type="application/json" id="flashData">'+json.dumps([dict(n=a['n'],title=a['title'],core=a['core'],memory=a['memory']) for a in articles],ensure_ascii=False).replace('</',r'<\/')+'</script></body></html>'
 body=enhance_page(body,city_data(overview),main=True)
 body=body.replace('<section class="chapter" id="creeds">','<section class="chapter" id="creeds"><a class="button primary studio-link" href="creeds.html">✦ 三经深度对读 · 五维比较与回忆 ↗</a>',1)
 assert 'id="liveMap"' in body, 'Modern map panel missing from main page'
@@ -125,7 +126,10 @@ atlas=atlas.replace('<section id="scenes"',story()+'<section id="scenes"',1).rep
 atlas=atlas.replace('<div class="toolbar"><a class="button primary" href="#scenes">','<div class="toolbar"><a class="button" href="#story">▶ 五幕短片</a><a class="button" href="creeds.html">三经对读 ↗</a><a class="button primary" href="#scenes">',1)
 (OUT/'atlas.html').write_text(atlas,encoding='utf8',newline='\n')
 (OUT/'creeds.html').write_text(creed_page(head,topbar,city_data(overview),originals['documents']),encoding='utf8',newline='\n')
+(OUT/'connections.html').write_text(connections(head,topbar,city_data(overview)),encoding='utf8',newline='\n')
+finish_pages(ROOT)
 (OUT/'favicon.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#204c40"/><text x="32" y="45" text-anchor="middle" fill="#e8dab5" font-size="43">✦</text></svg>',encoding='utf8')
-manifest={p.relative_to(OUT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in OUT.rglob('*') if p.is_file() and p.suffix in ('.html','.css','.js','.json','.svg','.mp4','.webp') and p.name!='manifest.json'}
+reader_stats={d['key']:(OUT/('reader.html' if d['key']=='apostles' else 'reader-'+d['key']+'.html')).stat().st_size for d in originals['documents']}
+manifest={p.relative_to(OUT).as_posix():hashlib.sha256(p.read_bytes() if p.suffix in ('.mp4','.webp') else p.read_bytes().replace(b'\r\n',b'\n')).hexdigest() for p in OUT.rglob('*') if p.is_file() and p.suffix in ('.html','.css','.js','.json','.svg','.mp4','.webp') and p.name!='manifest.json'}
 (OUT/'manifest.json').write_text(json.dumps({'version':VERSION,'date':DATE,'files':manifest,'reader_bytes':reader_stats},indent=2),encoding='utf8',newline='\n')
 print(f'Built {len(articles)} commentary articles; {sum(len(d["sections"]) for d in originals["documents"])} original sections.')

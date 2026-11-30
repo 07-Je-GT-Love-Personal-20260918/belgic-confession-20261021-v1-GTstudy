@@ -24,6 +24,9 @@ jobs:
           node --check dist/app.js
           node --check dist/enhance.js
           node --check dist/reader.js
+          node --check dist/passages.js
+          node --check dist/reference-core.js
+          node scripts/check_references.cjs
           python3 scripts/check_static.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

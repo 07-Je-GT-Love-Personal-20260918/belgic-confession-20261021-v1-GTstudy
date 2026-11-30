@@ -18,7 +18,7 @@
   $('#readerMask').addEventListener('click', () => mask(!document.body.classList.contains('masked')));
   $$('.reader-passage').forEach(p => {
     const toggle = () => { if (!document.body.classList.contains('masked') || getSelection()?.toString()) return; p.classList.toggle('revealed'); const show = p.classList.contains('revealed'); p.setAttribute('aria-expanded', String(show)); p.querySelector('.original-text').setAttribute('aria-hidden', String(!show)); };
-    p.addEventListener('click', toggle); p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+    p.addEventListener('click', e => { if (!e.target.closest('.verse-ref')) toggle(); }); p.addEventListener('keydown', e => { if(e.target.closest('.verse-ref')) return; if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
   });
   const text = () => doc.title + '\n\n' + doc.sections.map(s => (doc.sections.length > 1 ? s.title + '\n\n' : '') + s.text).join('\n\n');
   $('#readerCopy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(text()); status('原始全文已复制，不包含个人标记样式。'); } catch { status('浏览器未允许复制，请选择正文手动复制。'); } });

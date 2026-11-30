@@ -1,0 +1,283 @@
+{
+  "date": "2026-11-30",
+  "method": "Edge via CUA; measured actual innerWidth",
+  "layouts": [
+    {
+      "client": 305,
+      "overflow": false,
+      "page": "/connections.html",
+      "width": 320
+    },
+    {
+      "client": 305,
+      "overflow": false,
+      "page": "/index.html",
+      "width": 320
+    },
+    {
+      "client": 305,
+      "overflow": false,
+      "page": "/atlas.html",
+      "width": 320
+    },
+    {
+      "client": 305,
+      "overflow": false,
+      "page": "/creeds.html",
+      "width": 320
+    },
+    {
+      "client": 305,
+      "overflow": false,
+      "page": "/reader.html",
+      "width": 320
+    },
+    {
+      "client": 305,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "width": 320
+    },
+    {
+      "client": 305,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "width": 320
+    },
+    {
+      "client": 305,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "width": 320
+    },
+    {
+      "client": 305,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "width": 320
+    },
+    {
+      "client": 305,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "width": 320
+    },
+    {
+      "client": 305,
+      "overflow": false,
+      "page": "/source-report.html",
+      "width": 320
+    },
+    {
+      "client": 360,
+      "overflow": false,
+      "page": "/connections.html",
+      "width": 375
+    },
+    {
+      "client": 360,
+      "overflow": false,
+      "page": "/index.html",
+      "width": 375
+    },
+    {
+      "client": 360,
+      "overflow": false,
+      "page": "/atlas.html",
+      "width": 375
+    },
+    {
+      "client": 360,
+      "overflow": false,
+      "page": "/creeds.html",
+      "width": 375
+    },
+    {
+      "client": 360,
+      "overflow": false,
+      "page": "/reader.html",
+      "width": 375
+    },
+    {
+      "client": 360,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "width": 375
+    },
+    {
+      "client": 360,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "width": 375
+    },
+    {
+      "client": 360,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "width": 375
+    },
+    {
+      "client": 360,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "width": 375
+    },
+    {
+      "client": 360,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "width": 375
+    },
+    {
+      "client": 360,
+      "overflow": false,
+      "page": "/source-report.html",
+      "width": 375
+    },
+    {
+      "client": 753,
+      "overflow": false,
+      "page": "/connections.html",
+      "width": 768
+    },
+    {
+      "client": 753,
+      "overflow": false,
+      "page": "/index.html",
+      "width": 768
+    },
+    {
+      "client": 753,
+      "overflow": false,
+      "page": "/atlas.html",
+      "width": 768
+    },
+    {
+      "client": 753,
+      "overflow": false,
+      "page": "/creeds.html",
+      "width": 768
+    },
+    {
+      "client": 753,
+      "overflow": false,
+      "page": "/reader.html",
+      "width": 768
+    },
+    {
+      "client": 753,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "width": 768
+    },
+    {
+      "client": 753,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "width": 768
+    },
+    {
+      "client": 753,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "width": 768
+    },
+    {
+      "client": 753,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "width": 768
+    },
+    {
+      "client": 753,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "width": 768
+    },
+    {
+      "client": 753,
+      "overflow": false,
+      "page": "/source-report.html",
+      "width": 768
+    },
+    {
+      "client": 1425,
+      "overflow": false,
+      "page": "/connections.html",
+      "width": 1440
+    },
+    {
+      "client": 1425,
+      "overflow": false,
+      "page": "/index.html",
+      "width": 1440
+    },
+    {
+      "client": 1425,
+      "overflow": false,
+      "page": "/atlas.html",
+      "width": 1440
+    },
+    {
+      "client": 1425,
+      "overflow": false,
+      "page": "/creeds.html",
+      "width": 1440
+    },
+    {
+      "client": 1425,
+      "overflow": false,
+      "page": "/reader.html",
+      "width": 1440
+    },
+    {
+      "client": 1425,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "width": 1440
+    },
+    {
+      "client": 1425,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "width": 1440
+    },
+    {
+      "client": 1425,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "width": 1440
+    },
+    {
+      "client": 1425,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "width": 1440
+    },
+    {
+      "client": 1425,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "width": 1440
+    },
+    {
+      "client": 1425,
+      "overflow": false,
+      "page": "/source-report.html",
+      "width": 1440
+    }
+  ],
+  "passed": [
+    "2010 reader actually embeds and selects VERSION2=rcuv",
+    "Romans 9:11 and 2 Timothy 1:13-14 actually displayed",
+    "Citation and title toggle; dedicated close button",
+    "320px card stays inside client width",
+    "John 6/10/17/18 continuation dropdown preserves chapter and verses",
+    "Repeated five historical disclosures return closed without overflow",
+    "129 Heidelberg sections text matches canonical payload after enhancement"
+  ],
+  "notes": [
+    "Copyrighted Bible is displayed by an external authorized reader; not copied into repository",
+    "Third-party frame has its own internal layout and scrolling"
+  ]
+}

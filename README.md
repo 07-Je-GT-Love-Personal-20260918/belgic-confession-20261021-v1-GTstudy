@@ -1,3 +1,38 @@
+# 比利时信条 · 20261130 · v4.0.0 · GTstudy
+
+**主题—时间—版本：比利时信条—20261130—v4.0.0—GTstudy**
+
+| 平台 | 本版公开入口 |
+| --- | --- |
+| GitHub Pages | https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/ |
+| Surge | https://belgic-confession-20261130-v4-gtstudy.surge.sh/ |
+| Vercel | https://belgic-confession-20261130-v4-gtstudy.vercel.app/ |
+| 原仓库 | https://github.com/07-Je-GT-Love-Personal-20260918/belgic-confession-20261021-v1-GTstudy |
+
+## v4 更新
+
+- 新增 `connections.html`：五个历史现场、四组圣经与圣约联读、文化关系图、研读流程、30秒复述路径。地图、地名、史实和原创释义分开说明。
+- 全站经文索引增加按需卡片。支持简繁体书名、逗号分节、连续章与跨章、单章书引用；按可见段落渐进扫描，避免一次改写整套阅读页。
+- 经文卡片按需嵌入获授权的信望爱读经页，固定初始参数 `VERSION2=rcuv`，即《和合本修订版2010》（神版、繁体）。本站没有复制该译本数据库，不把普通和合本当作2010版，也不自动转换经文字形。第三方阅读器有自身布局、上下文和内部滚动，必须联网。
+- 再点原索引或卡片标题、点击关闭按钮或在主页面按Esc可收起。手机卡片不越过屏幕边界。网络失败时保留指定版本原站入口。
+- 原信经、信条中文全文及附经索引保持原样；阅读按钮在浏览器渐进添加，不改动232个规范文本单元。打印和复制仍使用规范文本。
+- 动画只在可见区域运行，并尊重减少动画设置。沿用v3的五种底图、离线地理图和字幕短片；在线地图不保证所有网络可达。
+
+## 验收与恢复
+
+`qa/v4-browser.json`：Edge实际检查11页 × 4种实际视口（320/375/768/1440），44组页面无横向溢出；实际加载授权2010阅读器、经节切换和手机标题收起。
+`qa/v4-reference-check.json`：解析与版本参数检查；`qa/static-check.json`：232单元、37条及本地链接完整性。
+
+恢复上一版：`git switch -c restore-v3 v3.0.0-20261114`。本版恢复标签：`v4.0.0-20261130`。离线包见 Releases；外部地图与经文阅读器仍需联网。跨域迁移学习数据请从旧站导出再导入，数据不会自动跨域同步。
+
+构建：`python build.py`；检查：`python scripts/check_static.py`、`node scripts/check_references.cjs`。
+
+经文版权与可用范围说明：[信望爱](https://www.fhl.net/main/fhl/fhl8.html)；[2010译本说明](https://www.bible.com/versions/2625)。本版未宣称遍读CCI全站；已有155来源、232单元的2026-11-14核验记录保留。
+
+---
+
+## v3及以前发布记录
+
 # 比利时信条 · belgic-confession-20261114-v3-GTstudy
 
 **主题—时间—版本：比利时信条—20261114—v3.0.0—GTstudy**

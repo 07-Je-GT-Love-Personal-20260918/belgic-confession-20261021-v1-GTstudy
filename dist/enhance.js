@@ -29,7 +29,7 @@
   // Keep motion on the compositor and only while a decorative element is on screen.
   if ('IntersectionObserver' in window && !reduce()) {
     const motion = new IntersectionObserver(entries => entries.forEach(entry => entry.target.classList.toggle('motion-active', entry.isIntersecting)), { rootMargin: '80px' });
-    $$('.hero-art,.concept-map,.atlas-invite,.live-map-card').forEach(el => motion.observe(el));
+    $$('.hero-art,.concept-map,.atlas-invite,.live-map-card,.region-chart').forEach(el => motion.observe(el));
   }
 
   // Six historical scenes: roving keyboard focus and linked city selection.

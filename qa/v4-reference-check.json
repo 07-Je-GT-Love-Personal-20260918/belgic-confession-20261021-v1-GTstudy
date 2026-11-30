@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-30",
+  "cases": 9,
+  "version_parameter": "VERSION2=rcuv",
+  "pages": [
+    {
+      "file": "atlas.html",
+      "reference_groups": 4
+    },
+    {
+      "file": "connections.html",
+      "reference_groups": 32
+    },
+    {
+      "file": "creeds.html",
+      "reference_groups": 4
+    },
+    {
+      "file": "index.html",
+      "reference_groups": 872
+    },
+    {
+      "file": "reader-athanasian.html",
+      "reference_groups": 0
+    },
+    {
+      "file": "reader-belgic.html",
+      "reference_groups": 668
+    },
+    {
+      "file": "reader-dort.html",
+      "reference_groups": 301
+    },
+    {
+      "file": "reader-heidelberg.html",
+      "reference_groups": 876
+    },
+    {
+      "file": "reader-nicene.html",
+      "reference_groups": 0
+    },
+    {
+      "file": "reader.html",
+      "reference_groups": 0
+    },
+    {
+      "file": "source-report.html",
+      "reference_groups": 0
+    }
+  ]
+}
