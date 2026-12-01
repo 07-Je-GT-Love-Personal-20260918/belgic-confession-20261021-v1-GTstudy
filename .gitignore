@@ -7,3 +7,5 @@ qa/*.png
 dist/CNAME
 
 .vercel
+
+.build-deps/
