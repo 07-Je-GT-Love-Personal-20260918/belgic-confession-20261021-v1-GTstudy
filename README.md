@@ -25,7 +25,7 @@
 
 上一版固定标签：v4.0.0-20261130。本版标签：v5.0.0-20261201。恢复时从对应标签建立分支，再按同样流程部署，避免覆盖历史。离线发布包保留在 releases/ 与 GitHub Releases；在线地图、外部经文仍需联网。
 
-构建：先 `python -m pip install -r requirements-build.txt`，再 `python build.py`。检查：`python scripts/check_static.py`、`node scripts/check_references.cjs`。公开三站逐资源核验记录：qa/v5-public-check.json。
+构建：先 `python -m pip install -r requirements-build.txt`，再 `python build.py`。检查：`python scripts/check_static.py`、`node scripts/check_references.cjs`。公开三站逐资源核验：96/96项与本地发布内容一致（2026-12-01）；记录：qa/v5-public-check.json。
 
 不同域名的个人笔记不会自动迁移；请从旧站导出后在新站导入。GitHub Pages原地址保持不变。
 
