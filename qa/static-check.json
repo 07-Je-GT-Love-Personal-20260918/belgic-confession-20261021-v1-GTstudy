@@ -1,72 +1,72 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "original_sections": 232,
   "commentary_articles": 37,
   "pages": [
     {
       "file": "atlas.html",
-      "ids": 74,
-      "links": 33,
+      "ids": 103,
+      "links": 102,
       "local_links_ok": true
     },
     {
       "file": "connections.html",
-      "ids": 48,
-      "links": 22,
+      "ids": 66,
+      "links": 68,
       "local_links_ok": true
     },
     {
       "file": "creeds.html",
-      "ids": 41,
-      "links": 19,
+      "ids": 52,
+      "links": 43,
       "local_links_ok": true
     },
     {
       "file": "index.html",
-      "ids": 170,
-      "links": 139,
+      "ids": 446,
+      "links": 513,
       "local_links_ok": true
     },
     {
       "file": "reader-athanasian.html",
-      "ids": 47,
-      "links": 14,
+      "ids": 53,
+      "links": 22,
       "local_links_ok": true
     },
     {
       "file": "reader-belgic.html",
-      "ids": 83,
-      "links": 87,
+      "ids": 89,
+      "links": 166,
       "local_links_ok": true
     },
     {
       "file": "reader-dort.html",
-      "ids": 109,
-      "links": 139,
+      "ids": 119,
+      "links": 274,
       "local_links_ok": true
     },
     {
       "file": "reader-heidelberg.html",
-      "ids": 175,
-      "links": 271,
+      "ids": 181,
+      "links": 534,
       "local_links_ok": true
     },
     {
       "file": "reader-nicene.html",
-      "ids": 47,
-      "links": 14,
+      "ids": 53,
+      "links": 22,
       "local_links_ok": true
     },
     {
       "file": "reader.html",
-      "ids": 47,
-      "links": 14,
+      "ids": 53,
+      "links": 22,
       "local_links_ok": true
     },
     {
       "file": "source-report.html",
-      "ids": 8,
-      "links": 237,
+      "ids": 14,
+      "links": 241,
       "local_links_ok": true
     }
   ],

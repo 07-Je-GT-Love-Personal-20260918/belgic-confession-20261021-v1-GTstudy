@@ -1,3 +1,38 @@
+# 比利时信条 · 20261201 · v5.0.0 · GTstudy
+
+**主题—时间—版本：比利时信条—20261201—v5.0.0—GTstudy**
+
+| 平台 | 本版公开入口 |
+| --- | --- |
+| GitHub Pages | https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/ |
+| Surge | https://belgic-confession-20261201-v5-gtstudy.surge.sh/ |
+| Vercel | https://belgic-confession-20261201-v5-gtstudy.vercel.app/ |
+| 原仓库 | https://github.com/07-Je-GT-Love-Personal-20260918/belgic-confession-20261021-v1-GTstudy |
+
+## v5 更新与来源
+
+本版从原 GTstudy v4（bd67033）继续开发；没有复制 GROKstudy 的站点代码或内容。GROK 仓库未推送、未部署，本地准备改动已撤销，核对记录见 qa/grok-restoration.json。
+
+- 20余个五视图图标记忆索引：图块、全题、结构、路径、词谱；支持键盘切换与聚焦阅读。同一组节点复用，不重复加载正文。
+- 新增历史文化六次深读：告白、翻译、城市传播、教理安慰、蒙恩途径、终末责任。每项包含认信互证、三步流程和复述练习。
+- 全站真实标题生成三级目录，可分级展开；右下角快捷导航改为默认可见的半透明单列。
+- 扩展横向阅读空间；将版本、原文来源、阅读器说明移到页尾折叠区。保留规范文本原字、原标点和原文 HTML，不以样式修改文字。
+- 保留 GTstudy v4 的八种笔记标记、批注、导入导出、地图多源选择、离线地图、五幕短片与2010版经文阅读卡片；动画遵循减少动画偏好。
+
+## 检查与恢复
+
+44组真实浏览器页面检查（11页 × 320/375/768/1440）无横向溢出；五种视图、聚焦、分级目录与指定版本经文卡片已实际点击检查。记录：qa/v5-browser.json。232个原文单元、37条解读和本地链接由静态检查核验。
+
+上一版固定标签：v4.0.0-20261130。本版标签：v5.0.0-20261201。恢复时从对应标签建立分支，再按同样流程部署，避免覆盖历史。离线发布包保留在 releases/ 与 GitHub Releases；在线地图、外部经文仍需联网。
+
+构建：先 `python -m pip install -r requirements-build.txt`，再 `python build.py`。检查：`python scripts/check_static.py`、`node scripts/check_references.cjs`。公开三站逐资源核验记录：qa/v5-public-check.json。
+
+不同域名的个人笔记不会自动迁移；请从旧站导出后在新站导入。GitHub Pages原地址保持不变。
+
+---
+
+## v4 及以前记录
+
 # 比利时信条 · 20261130 · v4.0.0 · GTstudy
 
 **主题—时间—版本：比利时信条—20261130—v4.0.0—GTstudy**

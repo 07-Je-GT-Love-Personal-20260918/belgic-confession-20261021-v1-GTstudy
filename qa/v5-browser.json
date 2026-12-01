@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-01",
+  "rows": [
+    {
+      "maps": 8,
+      "overflow": false,
+      "page": "/index.html",
+      "width": 320
+    },
+    {
+      "maps": 4,
+      "overflow": false,
+      "page": "/atlas.html",
+      "width": 320
+    },
+    {
+      "maps": 4,
+      "overflow": false,
+      "page": "/connections.html",
+      "width": 320
+    },
+    {
+      "maps": 2,
+      "overflow": false,
+      "page": "/creeds.html",
+      "width": 320
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader.html",
+      "width": 320
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "width": 320
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "width": 320
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "width": 320
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "width": 320
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "width": 320
+    },
+    {
+      "maps": 0,
+      "overflow": false,
+      "page": "/source-report.html",
+      "width": 320
+    },
+    {
+      "maps": 8,
+      "overflow": false,
+      "page": "/index.html",
+      "width": 375
+    },
+    {
+      "maps": 4,
+      "overflow": false,
+      "page": "/atlas.html",
+      "width": 375
+    },
+    {
+      "maps": 4,
+      "overflow": false,
+      "page": "/connections.html",
+      "width": 375
+    },
+    {
+      "maps": 2,
+      "overflow": false,
+      "page": "/creeds.html",
+      "width": 375
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader.html",
+      "width": 375
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "width": 375
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "width": 375
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "width": 375
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "width": 375
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "width": 375
+    },
+    {
+      "maps": 0,
+      "overflow": false,
+      "page": "/source-report.html",
+      "width": 375
+    },
+    {
+      "maps": 8,
+      "overflow": false,
+      "page": "/index.html",
+      "width": 768
+    },
+    {
+      "maps": 4,
+      "overflow": false,
+      "page": "/atlas.html",
+      "width": 768
+    },
+    {
+      "maps": 4,
+      "overflow": false,
+      "page": "/connections.html",
+      "width": 768
+    },
+    {
+      "maps": 2,
+      "overflow": false,
+      "page": "/creeds.html",
+      "width": 768
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader.html",
+      "width": 768
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "width": 768
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "width": 768
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "width": 768
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "width": 768
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "width": 768
+    },
+    {
+      "maps": 0,
+      "overflow": false,
+      "page": "/source-report.html",
+      "width": 768
+    },
+    {
+      "maps": 8,
+      "overflow": false,
+      "page": "/index.html",
+      "width": 1440
+    },
+    {
+      "maps": 4,
+      "overflow": false,
+      "page": "/atlas.html",
+      "width": 1440
+    },
+    {
+      "maps": 4,
+      "overflow": false,
+      "page": "/connections.html",
+      "width": 1440
+    },
+    {
+      "maps": 2,
+      "overflow": false,
+      "page": "/creeds.html",
+      "width": 1440
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader.html",
+      "width": 1440
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "width": 1440
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "width": 1440
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "width": 1440
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "width": 1440
+    },
+    {
+      "maps": 1,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "width": 1440
+    },
+    {
+      "maps": 0,
+      "overflow": false,
+      "page": "/source-report.html",
+      "width": 1440
+    }
+  ],
+  "modes": [
+    "full",
+    "groups",
+    "route",
+    "words",
+    "tiles"
+  ],
+  "verse": {
+    "open": true,
+    "src": "https://bible.fhl.net/new/read.php?chineses=%E5%BC%97&chap=1&sec=3-14&VERSION2=rcuv&TABFLAG=1"
+  },
+  "method": "CUA Edge DOM and click checks; 11 pages × 4 widths; explicit settled view checks"
+}
