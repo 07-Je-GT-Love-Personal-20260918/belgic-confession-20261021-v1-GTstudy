@@ -25,7 +25,7 @@
 
 恢复上一版：从 v5.0.0-20261201 标签建立恢复分支；本版标签 v6.0.0-20261201。离线包保留在 releases/ 和 GitHub Releases。地图与外部经文仍需联网。所有改动仅在原 GTstudy 仓库，未改动 GROK。
 
-构建和检查：先安装 requirements-build.txt，再运行 python build.py、python scripts/check_static.py、node scripts/check_references.cjs。三个站点逐资源核验见 qa/v6-public-check.json。
+构建和检查：先安装 requirements-build.txt，再运行 python build.py、python scripts/check_static.py、node scripts/check_references.cjs。三个站点105/105项资源与本地发布一致（2026-12-01），见 qa/v6-public-check.json。首页HTML从431637字节减至88088字节，减少79.6%；此为体积对比，不是帧率承诺。
 
 ---
 
