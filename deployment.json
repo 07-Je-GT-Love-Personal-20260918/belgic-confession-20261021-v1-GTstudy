@@ -1,14 +1,14 @@
 {
   "theme": "比利时信条",
-  "edition": "belgic-confession-20261201-v5-GTstudy",
-  "version": "5.0.0",
+  "edition": "belgic-confession-20261201-v6-GTstudy",
+  "version": "6.0.0",
   "created": "2026-10-21",
   "released": "2026-12-01",
   "timezone": "Asia/Taipei",
   "repository": "https://github.com/07-Je-GT-Love-Personal-20260918/belgic-confession-20261021-v1-GTstudy",
   "githubPagesUrl": "https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/",
-  "surgeUrl": "https://belgic-confession-20261201-v5-gtstudy.surge.sh/",
-  "vercelUrl": "https://belgic-confession-20261201-v5-gtstudy.vercel.app/",
+  "surgeUrl": "https://belgic-confession-20261201-v6-gtstudy.surge.sh/",
+  "vercelUrl": "https://belgic-confession-20261201-v6-gtstudy.vercel.app/",
   "vercelProjectId": "prj_PDnsL7NU4BlT3JgmUL9q7XFlYurC",
   "vercelTeam": "abners-projects-6f97a189",
   "vercelProjectDomainVerified": true,
@@ -18,7 +18,7 @@
     "surge": "official CLI, existing authenticated account",
     "vercel": "official CLI, existing authenticated account; Git provider connection attempted but failed"
   },
-  "restoreTag": "v5.0.0-20261201",
+  "restoreTag": "v6.0.0-20261201",
   "sourceBaseline": {
     "date": "2026-10-21",
     "pages": 155,
@@ -28,9 +28,9 @@
   "latestSourceAttempt": "v3: 155/155 URLs fetched and 232/232 text units matched, ignoring layout whitespace",
   "verificationFiles": [
     "qa/static-check.json",
-    "qa/v5-reference-check.json",
-    "qa/v5-browser.json",
-    "qa/v5-public-check.json"
+    "qa/v6-reference-check.json",
+    "qa/v6-browser.json",
+    "qa/v6-public-check.json"
   ],
   "history": [
     {
@@ -59,14 +59,13 @@
       "restoreTag": "v4.0.0-20261130",
       "surgeUrl": "https://belgic-confession-20261130-v4-gtstudy.surge.sh/",
       "vercelUrl": "https://belgic-confession-20261130-v4-gtstudy.vercel.app/"
+    },
+    {
+      "version": "5.0.0",
+      "released": "2026-12-01",
+      "restoreTag": "v5.0.0-20261201",
+      "surgeUrl": "https://belgic-confession-20261201-v5-gtstudy.surge.sh/",
+      "vercelUrl": "https://belgic-confession-20261201-v5-gtstudy.vercel.app/"
     }
-  ],
-  "publishedSiteCommit": "0f15e6a",
-  "githubPagesWorkflow": 46626849247,
-  "vercelDeployment": "https://belgic-confession-20261021-v1-gtstudy-6ntiszyoj.vercel.app",
-  "verifiedPublicResources": {
-    "passed": 96,
-    "total": 96,
-    "checked": "2026-12-01"
-  }
+  ]
 }

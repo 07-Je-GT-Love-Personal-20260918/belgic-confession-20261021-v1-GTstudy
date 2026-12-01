@@ -1,3 +1,36 @@
+# 比利时信条 · 20261201 · v6.0.0 · GTstudy
+
+**主题—时间—版本：比利时信条—20261201—v6.0.0—GTstudy**
+
+| 平台 | 本版公开入口 |
+| --- | --- |
+| GitHub Pages | https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/ |
+| Surge | https://belgic-confession-20261201-v6-gtstudy.surge.sh/ |
+| Vercel | https://belgic-confession-20261201-v6-gtstudy.vercel.app/ |
+| 原仓库 | https://github.com/07-Je-GT-Love-Personal-20260918/belgic-confession-20261021-v1-GTstudy |
+
+## v6：重整阅读，而非堆叠模块
+
+- 首页按圣经主线、圣约、普世信经、三项联合信条、记忆应用组织；五步路径指向专门页面。
+- 37条完整解读移入 study.html。默认先读核心、互证与记忆句；经文论证、圣约、历史、误区与应用按需展开。未删减原有37条释义内容。
+- 目录分为全站入口、原文书房与本页章节；逐条深读按六个教义主题分组，独立展开。旧的 index.html#article-N 链接仍可进入对应条目。
+- 重新设计蓝灰主题、系统无衬线字体、线性SVG图标、卡片与深色主题。图标记忆图改为可选工具，正文不再反复出现同级大标题。
+- 性能措施：拆分首页与长篇深读；长章节和条目在接近视口时渲染；不使用滚动时持续运动的装饰；缩小模糊效果范围，减少绘制。保留原有按需地图与经文加载，尊重减少动画设置。未声称所有设备达到相同帧率。
+
+## 验收与恢复
+
+12页 × 4种屏宽（320/375/768/1440），48组检查未见横向溢出或重复主标题；反复点击深读、原文、笔记展开/收起；检查深色主题、目录、五种记忆视图与聚焦模式。见 qa/v6-browser.json。
+
+232个原文单元保持原字、标点及原始HTML；37条解读保留。见 qa/static-check.json；经文索引与2010版参数检查见 qa/v6-reference-check.json。
+
+恢复上一版：从 v5.0.0-20261201 标签建立恢复分支；本版标签 v6.0.0-20261201。离线包保留在 releases/ 和 GitHub Releases。地图与外部经文仍需联网。所有改动仅在原 GTstudy 仓库，未改动 GROK。
+
+构建和检查：先安装 requirements-build.txt，再运行 python build.py、python scripts/check_static.py、node scripts/check_references.cjs。三个站点逐资源核验见 qa/v6-public-check.json。
+
+---
+
+## v5 与以前版本记录
+
 # 比利时信条 · 20261201 · v5.0.0 · GTstudy
 
 **主题—时间—版本：比利时信条—20261201—v5.0.0—GTstudy**

@@ -1,6 +1,7 @@
 from study_v3 import story, offline_map, creed_page
 from study_v4 import connections, finish_pages
-from study_v5 import apply as apply_v5, VERSION, DATE
+from study_v5 import apply as apply_v5
+from study_v6 import apply as apply_v6, VERSION, DATE
 """Build the complete static study edition. Python standard library only."""
 from pathlib import Path
 import json, html, hashlib
@@ -131,6 +132,7 @@ atlas=atlas.replace('<div class="toolbar"><a class="button primary" href="#scene
 (OUT/'source-report.html').write_bytes((ROOT/'research/source-report-base.html').read_bytes())
 finish_pages(ROOT)
 v5_stats=apply_v5(ROOT)
+apply_v6(ROOT)
 (OUT/'favicon.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#204c40"/><text x="32" y="45" text-anchor="middle" fill="#e8dab5" font-size="43">✦</text></svg>',encoding='utf8')
 reader_stats={d['key']:(OUT/('reader.html' if d['key']=='apostles' else 'reader-'+d['key']+'.html')).stat().st_size for d in originals['documents']}
 manifest={p.relative_to(OUT).as_posix():hashlib.sha256(p.read_bytes() if p.suffix in ('.mp4','.webp') else p.read_bytes().replace(b'\r\n',b'\n')).hexdigest() for p in OUT.rglob('*') if p.is_file() and p.suffix in ('.html','.css','.js','.json','.svg','.mp4','.webp') and p.name!='manifest.json'}

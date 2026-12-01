@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-01",
+  "method": "Edge CUA actual page navigation, clicks, screenshots and DOM layout readings",
+  "rows": [
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/index.html",
+      "width": 320
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/study.html",
+      "width": 320
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/atlas.html",
+      "width": 320
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/connections.html",
+      "width": 320
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/creeds.html",
+      "width": 320
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader.html",
+      "width": 320
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "width": 320
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "width": 320
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "width": 320
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "width": 320
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "width": 320
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/source-report.html",
+      "width": 320
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/index.html",
+      "width": 375
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/study.html",
+      "width": 375
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/atlas.html",
+      "width": 375
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/connections.html",
+      "width": 375
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/creeds.html",
+      "width": 375
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader.html",
+      "width": 375
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "width": 375
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "width": 375
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "width": 375
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "width": 375
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "width": 375
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/source-report.html",
+      "width": 375
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/index.html",
+      "width": 768
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/study.html",
+      "width": 768
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/atlas.html",
+      "width": 768
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/connections.html",
+      "width": 768
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/creeds.html",
+      "width": 768
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader.html",
+      "width": 768
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "width": 768
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "width": 768
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "width": 768
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "width": 768
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "width": 768
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/source-report.html",
+      "width": 768
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/index.html",
+      "width": 1440
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/study.html",
+      "width": 1440
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/atlas.html",
+      "width": 1440
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/connections.html",
+      "width": 1440
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/creeds.html",
+      "width": 1440
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader.html",
+      "width": 1440
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "width": 1440
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "width": 1440
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "width": 1440
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "width": 1440
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "width": 1440
+    },
+    {
+      "headings": 1,
+      "overflow": false,
+      "page": "/source-report.html",
+      "width": 1440
+    }
+  ],
+  "expanded": [
+    {
+      "notes": true,
+      "open": true,
+      "original": true,
+      "overflow": false,
+      "width": 320
+    },
+    {
+      "notes": false,
+      "open": false,
+      "original": false,
+      "overflow": false,
+      "width": 375
+    },
+    {
+      "notes": true,
+      "open": true,
+      "original": true,
+      "overflow": false,
+      "width": 768
+    },
+    {
+      "notes": false,
+      "open": false,
+      "original": false,
+      "overflow": false,
+      "width": 1440
+    },
+    {
+      "notes": true,
+      "open": true,
+      "original": true,
+      "overflow": false,
+      "width": 375
+    },
+    {
+      "notes": true,
+      "open": true,
+      "original": true,
+      "overflow": false,
+      "width": 1440
+    }
+  ],
+  "modes": [
+    "full",
+    "groups",
+    "route",
+    "words",
+    "tiles"
+  ],
+  "menu": {
+    "open": true,
+    "overflow": false
+  }
+}

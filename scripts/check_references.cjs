@@ -8,6 +8,6 @@ assert.equal(r.find('比利时第34条，1561年；罗99:1').length,0);
 const report={date:'2026-12-01',cases:9,version_parameter:'VERSION2=rcuv',pages:[]};
 for(const file of fs.readdirSync('dist').filter(f=>f.endsWith('.html'))) {
  const html=fs.readFileSync('dist/'+file,'utf8').replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'').replace(/<[^>]*>/g,' ');
- const refs=r.find(html);report.pages.push({file,reference_groups:refs.length});assert(fs.readFileSync('dist/'+file,'utf8').includes('passages.js?v=5.0.0'));
+ const refs=r.find(html);report.pages.push({file,reference_groups:refs.length});assert(fs.readFileSync('dist/'+file,'utf8').includes('passages.js?v=6.0.0'));
 }
-fs.writeFileSync('qa/v5-reference-check.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));
+fs.writeFileSync('qa/v6-reference-check.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));
