@@ -1,78 +1,84 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "original_sections": 232,
   "commentary_articles": 37,
   "pages": [
     {
       "file": "atlas.html",
-      "ids": 103,
-      "links": 86,
+      "ids": 108,
+      "links": 90,
       "local_links_ok": true
     },
     {
       "file": "connections.html",
-      "ids": 66,
-      "links": 59,
+      "ids": 71,
+      "links": 63,
       "local_links_ok": true
     },
     {
       "file": "creeds.html",
-      "ids": 52,
-      "links": 48,
+      "ids": 57,
+      "links": 52,
       "local_links_ok": true
     },
     {
       "file": "index.html",
-      "ids": 92,
-      "links": 115,
+      "ids": 99,
+      "links": 164,
+      "local_links_ok": true
+    },
+    {
+      "file": "journey.html",
+      "ids": 55,
+      "links": 63,
       "local_links_ok": true
     },
     {
       "file": "reader-athanasian.html",
-      "ids": 53,
-      "links": 30,
+      "ids": 58,
+      "links": 33,
       "local_links_ok": true
     },
     {
       "file": "reader-belgic.html",
-      "ids": 89,
-      "links": 137,
+      "ids": 94,
+      "links": 176,
       "local_links_ok": true
     },
     {
       "file": "reader-dort.html",
-      "ids": 119,
-      "links": 215,
+      "ids": 124,
+      "links": 280,
       "local_links_ok": true
     },
     {
       "file": "reader-heidelberg.html",
-      "ids": 181,
-      "links": 413,
+      "ids": 186,
+      "links": 544,
       "local_links_ok": true
     },
     {
       "file": "reader-nicene.html",
-      "ids": 53,
-      "links": 30,
+      "ids": 58,
+      "links": 33,
       "local_links_ok": true
     },
     {
       "file": "reader.html",
-      "ids": 53,
-      "links": 30,
+      "ids": 58,
+      "links": 34,
       "local_links_ok": true
     },
     {
       "file": "source-report.html",
-      "ids": 14,
-      "links": 250,
+      "ids": 19,
+      "links": 252,
       "local_links_ok": true
     },
     {
       "file": "study.html",
-      "ids": 346,
-      "links": 145,
+      "ids": 351,
+      "links": 571,
       "local_links_ok": true
     }
   ],

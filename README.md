@@ -1,3 +1,40 @@
+# 比利时信条 · 20261202 · v7.0.0 · GTstudy
+
+**主题—时间—版本：比利时信条—20261202—v7.0.0—GTstudy**
+
+| 平台 | 本版公开入口 |
+| --- | --- |
+| GitHub Pages | https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/ |
+| Surge | https://belgic-confession-20261202-v7-gtstudy.surge.sh/ |
+| Vercel | https://belgic-confession-20261202-v7-gtstudy.vercel.app/ |
+| 原仓库 | https://github.com/07-Je-GT-Love-Personal-20260918/belgic-confession-20261021-v1-GTstudy |
+
+## v7：参考研读与独立特色
+
+研读用户指定CCstudy与GROKstudy的站点栏目、目录、动态逐卷资料、可视化和阅读方式。清单覆盖CCstudy 10个页面、66卷动态资料及相关脚本样式；GROKstudy 101个内部页面。qa/v7-reference-study.json 记录覆盖与取舍；取得页面不等于已经验证其中每一个历史、释经或年代判断。未把参考站点的长篇正文或实现代码复制到本项目。
+
+- 首页新增37条认信总图：六个主题有固定颜色，每个图块直接进入原有逐条深读。
+- 新增 journey.html 六段全景联读：每段整合圣经故事进程、圣约连接、历史文化现场、三组关键区别及主动回忆。首先区分救赎历史与认信历史，避免将信条当成新的启示阶段。
+- 37条新增关联阅读、组内联读与上下条导航；目录可按关键词筛选、按层级展开，并可直达条目内部的论证、圣约、历史、误区和应用。
+- 新增四种阅读强调色、专注模式、上次阅读入口和学习路径上下页。保留暗色主题、字号、原有八种笔记样式与导入导出。
+- 保留离线及多源在线地图、时间线、文化模块与五幕短片。页面按需渲染，未增加持续滚动动画或外部字体依赖。
+
+## 最新原文核验 · 2026-12-02
+
+实时读取155个CCI来源页，232/232原文单元匹配，差异0；仅忽略排版空白，不替换正文用字、标点或脚注。qa/v7-source-check.json 保存本次独立记录。旧版核验记录按原日期保留。此核验并非宣称已遍读CCI网站的所有内容，也不是重新完成PDF逐字审计。
+
+## 验收与恢复
+
+13页 × 4种屏宽（320/375/768/1440），52组检查无横向溢出、重复主标题或版本混用；实际检查目录筛选、层级、配色、专注模式、手机历史文化展开，以及联读→第18条→深读与原文的路径。详见 qa/v7-browser.json；原文及本地链接检查见 qa/static-check.json；经文解析检查见 qa/v7-reference-check.json。公开三站资源比对见 qa/v7-public-check.json。
+
+上一版恢复点 v6.0.0-20261201；本版固定标签 v7.0.0-20261202。离线包在 releases/ 与 GitHub Releases；在线地图和2010经文阅读器仍需联网。个人笔记跨域需导出再导入，旧存储格式保持兼容。
+
+构建：安装 requirements-build.txt 后运行 python build.py。核验：python scripts/check_static.py、node scripts/check_references.cjs。持续发布：GitHub Pages随main更新，Surge及Vercel使用既有项目与已登录工具部署。GROK仓库保持未改动。
+
+---
+
+## v6 及以前版本记录
+
 # 比利时信条 · 20261201 · v6.0.0 · GTstudy
 
 **主题—时间—版本：比利时信条—20261201—v6.0.0—GTstudy**

@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-02",
+  "method": "Edge CUA actual navigation, DOM checks and screenshots",
+  "rows": [
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/index.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/journey.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/study.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/atlas.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/connections.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/creeds.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/source-report.html",
+      "version": "7",
+      "width": 320
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/index.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/journey.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/study.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/atlas.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/connections.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/creeds.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/source-report.html",
+      "version": "7",
+      "width": 375
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/index.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/journey.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/study.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/atlas.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/connections.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/creeds.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/source-report.html",
+      "version": "7",
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/index.html",
+      "version": "7",
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/journey.html",
+      "version": "7",
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/study.html",
+      "version": "7",
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/atlas.html",
+      "version": "7",
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/connections.html",
+      "version": "7",
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/creeds.html",
+      "version": "7",
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader.html",
+      "version": "7",
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "version": "7",
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "version": "7",
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "version": "7",
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "version": "7",
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "version": "7",
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "overflow": false,
+      "page": "/source-report.html",
+      "version": "7",
+      "width": 1440
+    }
+  ],
+  "interactionChecks": [
+    "toc level controls",
+    "toc search 称义 and reset",
+    "jade palette",
+    "focus and Escape",
+    "mobile route-4 context and recall expansion",
+    "route-4 to article-18",
+    "article-18 depth and original expansion"
+  ],
+  "issues": []
+}

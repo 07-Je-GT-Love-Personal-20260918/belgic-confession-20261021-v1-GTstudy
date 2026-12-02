@@ -5,9 +5,9 @@ for(const [text,count,chap,sec] of [['罗9:11',1,9,'11'],['约6:37,44；10:29；
  const url=new URL(r.reader(hit.parts[0]));assert.equal(url.searchParams.get('VERSION2'),'rcuv');assert.equal(url.protocol,'https:');assert.equal(url.hostname,'bible.fhl.net');
 }
 assert.equal(r.find('比利时第34条，1561年；罗99:1').length,0);
-const report={date:'2026-12-01',cases:9,version_parameter:'VERSION2=rcuv',pages:[]};
+const report={date:'2026-12-02',cases:9,version_parameter:'VERSION2=rcuv',pages:[]};
 for(const file of fs.readdirSync('dist').filter(f=>f.endsWith('.html'))) {
  const html=fs.readFileSync('dist/'+file,'utf8').replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'').replace(/<[^>]*>/g,' ');
- const refs=r.find(html);report.pages.push({file,reference_groups:refs.length});assert(fs.readFileSync('dist/'+file,'utf8').includes('passages.js?v=6.0.0'));
+ const refs=r.find(html);report.pages.push({file,reference_groups:refs.length});assert(fs.readFileSync('dist/'+file,'utf8').includes('passages.js?v=7.0.0'));
 }
-fs.writeFileSync('qa/v6-reference-check.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));
+fs.writeFileSync('qa/v7-reference-check.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));
