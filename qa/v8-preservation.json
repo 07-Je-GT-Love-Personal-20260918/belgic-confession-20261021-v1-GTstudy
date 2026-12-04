@@ -1,0 +1,1520 @@
+{
+  "date": "2026-12-04",
+  "article_fields": 296,
+  "checks": [
+    {
+      "article": 1,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 1,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 1,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 1,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 1,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 1,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 1,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 1,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 2,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 2,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 2,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 2,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 2,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 2,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 2,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 2,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 3,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 3,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 3,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 3,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 3,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 3,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 3,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 3,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 4,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 4,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 4,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 4,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 4,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 4,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 4,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 4,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 5,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 5,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 5,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 5,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 5,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 5,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 5,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 5,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 6,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 6,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 6,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 6,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 6,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 6,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 6,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 6,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 7,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 7,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 7,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 7,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 7,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 7,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 7,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 7,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 8,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 8,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 8,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 8,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 8,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 8,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 8,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 8,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 9,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 9,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 9,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 9,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 9,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 9,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 9,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 9,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 10,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 10,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 10,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 10,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 10,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 10,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 10,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 10,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 11,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 11,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 11,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 11,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 11,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 11,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 11,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 11,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 12,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 12,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 12,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 12,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 12,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 12,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 12,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 12,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 13,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 13,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 13,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 13,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 13,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 13,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 13,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 13,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 14,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 14,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 14,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 14,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 14,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 14,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 14,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 14,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 15,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 15,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 15,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 15,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 15,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 15,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 15,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 15,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 16,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 16,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 16,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 16,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 16,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 16,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 16,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 16,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 17,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 17,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 17,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 17,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 17,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 17,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 17,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 17,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 18,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 18,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 18,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 18,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 18,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 18,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 18,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 18,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 19,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 19,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 19,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 19,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 19,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 19,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 19,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 19,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 20,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 20,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 20,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 20,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 20,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 20,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 20,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 20,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 21,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 21,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 21,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 21,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 21,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 21,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 21,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 21,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 22,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 22,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 22,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 22,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 22,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 22,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 22,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 22,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 23,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 23,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 23,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 23,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 23,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 23,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 23,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 23,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 24,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 24,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 24,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 24,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 24,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 24,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 24,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 24,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 25,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 25,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 25,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 25,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 25,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 25,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 25,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 25,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 26,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 26,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 26,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 26,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 26,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 26,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 26,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 26,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 27,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 27,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 27,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 27,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 27,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 27,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 27,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 27,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 28,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 28,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 28,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 28,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 28,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 28,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 28,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 28,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 29,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 29,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 29,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 29,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 29,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 29,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 29,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 29,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 30,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 30,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 30,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 30,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 30,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 30,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 30,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 30,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 31,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 31,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 31,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 31,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 31,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 31,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 31,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 31,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 32,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 32,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 32,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 32,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 32,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 32,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 32,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 32,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 33,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 33,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 33,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 33,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 33,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 33,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 33,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 33,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 34,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 34,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 34,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 34,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 34,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 34,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 34,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 34,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 35,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 35,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 35,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 35,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 35,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 35,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 35,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 35,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 36,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 36,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 36,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 36,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 36,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 36,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 36,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 36,
+      "field": "memory",
+      "preserved": true
+    },
+    {
+      "article": 37,
+      "field": "core",
+      "preserved": true
+    },
+    {
+      "article": 37,
+      "field": "logic",
+      "preserved": true
+    },
+    {
+      "article": 37,
+      "field": "biblical",
+      "preserved": true
+    },
+    {
+      "article": 37,
+      "field": "covenant",
+      "preserved": true
+    },
+    {
+      "article": 37,
+      "field": "context",
+      "preserved": true
+    },
+    {
+      "article": 37,
+      "field": "error",
+      "preserved": true
+    },
+    {
+      "article": 37,
+      "field": "application",
+      "preserved": true
+    },
+    {
+      "article": 37,
+      "field": "memory",
+      "preserved": true
+    }
+  ],
+  "moved_topics": [
+    {
+      "topic": "overview",
+      "destination": "foundations.html",
+      "substantive_paragraphs_preserved": true
+    },
+    {
+      "topic": "covenant",
+      "destination": "foundations.html",
+      "substantive_paragraphs_preserved": true
+    },
+    {
+      "topic": "compare",
+      "destination": "confessions.html",
+      "substantive_paragraphs_preserved": true
+    },
+    {
+      "topic": "creeds",
+      "destination": "confessions.html",
+      "substantive_paragraphs_preserved": true
+    },
+    {
+      "topic": "memory",
+      "destination": "practice.html",
+      "substantive_paragraphs_preserved": true
+    },
+    {
+      "topic": "sources",
+      "destination": "sources.html",
+      "substantive_paragraphs_preserved": true
+    }
+  ],
+  "canonical_sections": 232,
+  "excluded_from_topic_prose_check": "Decorative English eyebrow labels only, as requested."
+}

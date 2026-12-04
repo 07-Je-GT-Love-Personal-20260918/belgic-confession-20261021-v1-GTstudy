@@ -1,84 +1,108 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "original_sections": 232,
   "commentary_articles": 37,
   "pages": [
     {
       "file": "atlas.html",
       "ids": 108,
-      "links": 90,
+      "links": 96,
+      "local_links_ok": true
+    },
+    {
+      "file": "confessions.html",
+      "ids": 55,
+      "links": 55,
       "local_links_ok": true
     },
     {
       "file": "connections.html",
       "ids": 71,
-      "links": 63,
+      "links": 70,
       "local_links_ok": true
     },
     {
       "file": "creeds.html",
-      "ids": 57,
-      "links": 52,
+      "ids": 58,
+      "links": 59,
+      "local_links_ok": true
+    },
+    {
+      "file": "foundations.html",
+      "ids": 66,
+      "links": 101,
       "local_links_ok": true
     },
     {
       "file": "index.html",
-      "ids": 99,
-      "links": 164,
+      "ids": 51,
+      "links": 99,
       "local_links_ok": true
     },
     {
       "file": "journey.html",
       "ids": 55,
-      "links": 63,
+      "links": 70,
+      "local_links_ok": true
+    },
+    {
+      "file": "practice.html",
+      "ids": 66,
+      "links": 48,
       "local_links_ok": true
     },
     {
       "file": "reader-athanasian.html",
       "ids": 58,
-      "links": 33,
+      "links": 41,
       "local_links_ok": true
     },
     {
       "file": "reader-belgic.html",
       "ids": 94,
-      "links": 176,
+      "links": 184,
       "local_links_ok": true
     },
     {
       "file": "reader-dort.html",
       "ids": 124,
-      "links": 280,
+      "links": 288,
       "local_links_ok": true
     },
     {
       "file": "reader-heidelberg.html",
       "ids": 186,
-      "links": 544,
+      "links": 552,
       "local_links_ok": true
     },
     {
       "file": "reader-nicene.html",
       "ids": 58,
-      "links": 33,
+      "links": 41,
       "local_links_ok": true
     },
     {
       "file": "reader.html",
       "ids": 58,
-      "links": 34,
+      "links": 41,
       "local_links_ok": true
     },
     {
       "file": "source-report.html",
-      "ids": 19,
-      "links": 252,
+      "ids": 22,
+      "links": 263,
+      "local_links_ok": true
+    },
+    {
+      "file": "sources.html",
+      "ids": 61,
+      "links": 74,
       "local_links_ok": true
     },
     {
       "file": "study.html",
-      "ids": 351,
-      "links": 571,
+      "ids": 352,
+      "links": 577,
       "local_links_ok": true
     }
   ],

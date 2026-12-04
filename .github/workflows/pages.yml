@@ -22,6 +22,7 @@ jobs:
         run: |
           python3 -m pip install -r requirements-build.txt
           python3 build.py
+          node --check dist/edition-v8.js
           node --check dist/edition-v7.js
           node --check dist/edition-v6.js
           node --check dist/memory-v5.js

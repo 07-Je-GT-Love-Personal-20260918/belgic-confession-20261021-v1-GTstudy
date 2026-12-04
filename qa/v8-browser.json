@@ -1,0 +1,711 @@
+{
+  "date": "2026-12-04",
+  "method": "Edge CUA actual browser navigation and DOM layout checks",
+  "rows": [
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/index.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/study.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/foundations.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/journey.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/atlas.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/connections.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/confessions.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/creeds.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/practice.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/sources.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/source-report.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "version": "8",
+      "width": 320
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/index.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/study.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/foundations.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/journey.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/atlas.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/connections.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/confessions.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/creeds.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/practice.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/sources.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/source-report.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "version": "8",
+      "width": 375
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/index.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/study.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/foundations.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/journey.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/atlas.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/connections.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/confessions.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/creeds.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/practice.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/sources.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/source-report.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "version": "8",
+      "width": 768
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/index.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/study.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/foundations.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/journey.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/atlas.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/connections.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/confessions.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/creeds.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/practice.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/sources.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/source-report.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-nicene.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-athanasian.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-belgic.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-heidelberg.html",
+      "version": "8",
+      "width": 1440
+    },
+    {
+      "brand": false,
+      "directoryText": "",
+      "h1": 1,
+      "mainLeft": 0,
+      "overflow": false,
+      "page": "/reader-dort.html",
+      "version": "8",
+      "width": 1440
+    }
+  ],
+  "interactionChecks": {
+    "expanded": {
+      "depth": true,
+      "notes": true,
+      "open": true,
+      "original": true,
+      "overflow": false
+    },
+    "filtered": {
+      "cards": 5,
+      "wrappers": 5
+    },
+    "drawer": {
+      "brand": false,
+      "mainLeft": 0,
+      "open": true,
+      "toggleText": ""
+    },
+    "practice": {
+      "answerVisible": true,
+      "cards": 37,
+      "overflow": false
+    },
+    "resetVisible": 37
+  }
+}

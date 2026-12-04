@@ -1,3 +1,48 @@
+# 比利时信条 · 20261204 · v8.0.0 · GTstudy
+
+**主题—时间—版本：比利时信条—20261204—v8.0.0—GTstudy**
+
+| 平台 | 本版公开入口 |
+| --- | --- |
+| GitHub Pages | https://07-je-gt-love-personal-20260918.github.io/belgic-confession-20261021-v1-GTstudy/ |
+| Surge | https://belgic-confession-20261204-v8-gtstudy.surge.sh/ |
+| Vercel | https://belgic-confession-20261204-v8-gtstudy.vercel.app/ |
+| 原仓库 | https://github.com/07-Je-GT-Love-Personal-20260918/belgic-confession-20261021-v1-GTstudy |
+
+## v8：以《比利时信条》为中心的整体重构
+
+在原 GTstudy 仓库 v7 基础上重构，没有复制 GROK 项目，也没有将本站改为整本圣经门户。两份参考站点111个已发现页面于2026-12-03重新读取，全部成功，与前次快照一致；按其结构、目录、版式与可视化取舍，记录见 qa/v8-reference-review.json。读取覆盖不等于对参考站点每一论断作事实背书。
+
+### 新结构
+
+- 首页改为紧凑37条认信总图、问题入口、认信历史与六份原文入口。37条均配有对应语义图标。
+- study.html：37条原有深读改成可直接展开的条目，标题栏含已学标记；支持搜索、主题筛选、逐条/全部展开、原文与笔记。旧深链接继续自动打开对应条目。
+- foundations.html：新增八处教义承重关系及称义关系图，说明启示、三一与二性、护理、拣选、中保、称义、教会和圣礼怎样彼此关联；保留完整圣经总览与圣约主题。
+- confessions.html：保留并集中呈现三项联合信条比较、普世信经与改革宗认信的关系。
+- practice.html：保留37张回忆卡、自测、复习计划、学习进度与笔记导入导出。
+- sources.html：保留原有来源与版本主题。历史地图、文化、联读、三信经对读、六份干净原文页面均保留。
+
+### 新界面
+
+左上角移除品牌图标及文字，仅保留低透明度目录图标；主页入口由顶部栏目与右下角导航提供。目录改成覆盖式抽屉，主阅读区全宽，无永久侧栏缩进。替换v6/v7视觉样式为暖纸色与铜色强调的新主题，统一语义线性图标、标题、卡片、表格及手机栏目条。删除重复标题、装饰性英文标签、无效导航提示；来源说明移至底部，不删主题正文。
+
+### 内容、原文与验收
+
+- 37条原有解读的296个字段（核心、论证、圣经、圣约、处境、辨析、应用、记忆）全部保留；六个迁移主题的实质段落完整。见 qa/v8-preservation.json 与 qa/v8-content-migration.json。
+- 232个规范文本单元保持原有文字与HTML；2026-12-03实时读取155个CCI来源，232/232匹配，仅忽略排版空白，见 qa/v8-source-check.json。
+- 17页 × 4种屏宽（320/375/768/1440），68组最终浏览器检查无横向溢出、重复主标题、品牌残留或正文侧栏缩进。实际验证深链接、深读/原文/笔记展开、筛选与重置、目录搜索、37张回忆卡。见 qa/v8-browser.json。
+- 静态完整性与经文解析检查：qa/static-check.json、qa/v8-reference-check.json。三站公开比对记录：qa/v8-public-check.json。
+
+### 恢复与维护
+
+上一版固定标签 v7.0.0-20261202；本版固定标签 v8.0.0-20261204。离线包保留在 releases/ 与 GitHub Releases。原有个人学习与笔记存储键保持不变，跨域请导出再导入。在线地图和授权2010经文阅读器仍需联网。
+
+构建：安装 requirements-build.txt 后运行 python build.py。检查：python scripts/check_static.py、node scripts/check_references.cjs。GitHub Pages随main发布；Surge及Vercel使用原有账户、原有Vercel项目。GROK仓库未修改。
+
+---
+
+## v7 及以前版本记录
+
 # 比利时信条 · 20261202 · v7.0.0 · GTstudy
 
 **主题—时间—版本：比利时信条—20261202—v7.0.0—GTstudy**
